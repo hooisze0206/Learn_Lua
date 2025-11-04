@@ -20,14 +20,7 @@ end
 
 function Player:Action()
     choice = Menu()
-    while choice do
-        if choice > 3 then
-            print("❌ Invalid input. Please try again.")
-            break
-        end
-        return choice
-        
-    end
+    return choice
 end
 
 

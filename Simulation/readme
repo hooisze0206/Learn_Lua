@@ -1,0 +1,9 @@
+A clean module layout and runnable code files.
+
+An efficient min-heap event queue (for scheduling by time).
+
+Event, Scheduler, and Entity modules (metatables + OOP).
+
+A sample traffic_sim.lua that demonstrates one-time, repeating, and cancellable events.
+
+Usage notes and extension ideas.
